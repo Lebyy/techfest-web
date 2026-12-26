@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Techfest Web</title>
+  <desc id="desc">Techfest Web: a static site for event listings, schedules, sponsors, gallery, and other Techfest pages.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a0714"/><stop offset="55%" stop-color="#3b0764"/><stop offset="100%" stop-color="#091e3a"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="44"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="#cbd5e1" stroke-opacity="0.28" stroke-width="2"/>
+  <g opacity="0.36" filter="url(#glow)"><circle cx="936" cy="48" r="84" fill="#f472b6"/><circle cx="1082" cy="266" r="90" fill="#22d3ee"/></g>
+  <g transform="translate(62 46)">
+    <rect width="178" height="30" rx="15" fill="#f472b6" fill-opacity="0.12" stroke="#f9a8d4" stroke-opacity="0.35"/>
+    <text x="16" y="20" fill="#fce7f3" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">STATIC SITE · 16 EVENTS</text>
+    <text x="0" y="114" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="66" font-weight="750" letter-spacing="-2.5">Techfest Web</text>
+    <text x="2" y="162" fill="#fce7f3" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22">Event listings, schedules, sponsors, gallery, and more.</text>
+    <g transform="translate(2 190)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      <rect width="96" height="32" rx="9" fill="#0f172a" fill-opacity="0.84"/><text x="14" y="21" fill="#f9a8d4">HTML</text>
+      <rect x="108" width="96" height="32" rx="9" fill="#0f172a" fill-opacity="0.84"/><text x="122" y="21" fill="#bae6fd">CSS</text>
+      <rect x="216" width="132" height="32" rx="9" fill="#0f172a" fill-opacity="0.84"/><text x="230" y="21" fill="#fde68a">JavaScript</text>
+      <rect x="360" width="144" height="32" rx="9" fill="#0f172a" fill-opacity="0.84"/><text x="374" y="21" fill="#86efac">no build step</text>
+    </g>
+  </g>
+  <g transform="translate(748 46)">
+    <rect width="390" height="228" rx="24" fill="#06101f" fill-opacity="0.82" stroke="#94a3b8" stroke-opacity="0.3"/>
+    <text x="24" y="38" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" letter-spacing="1.4">SITE SECTIONS</text>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      <rect x="24" y="61" width="342" height="32" rx="9" fill="#3b0764" stroke="#c084fc" stroke-opacity="0.45"/><text x="38" y="82" fill="#e9d5ff">events/ · 16 listings</text>
+      <rect x="24" y="103" width="342" height="32" rx="9" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45"/><text x="38" y="124" fill="#bae6fd">gallery/ · feed/ · sponsors</text>
+      <rect x="24" y="145" width="342" height="32" rx="9" fill="#052e16" stroke="#86efac" stroke-opacity="0.45"/><text x="38" y="166" fill="#dcfce7">about-us/ · privacy-policy/</text>
+      <rect x="24" y="187" width="342" height="32" rx="9" fill="#4a1d0b" stroke="#fb923c" stroke-opacity="0.45"/><text x="38" y="208" fill="#fed7aa">terms-conditions/ · day pages</text>
+    </g>
+  </g>
+</svg>
